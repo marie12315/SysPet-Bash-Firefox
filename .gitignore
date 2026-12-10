@@ -1,0 +1,9 @@
+data/*.env
+data/*.csv
+data/*.log
+data/*.baseline
+data/*.previous
+data/quiet_since
+data/*.tmp*
+logs/*.log
+web/index.html
