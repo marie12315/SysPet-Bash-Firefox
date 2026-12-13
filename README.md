@@ -93,3 +93,5 @@ Run `./gpu-diagnose.sh` and inspect `data/current.env` to see the detected adapt
 - Guard Dog creates a baseline for project shell scripts on its first run. If you intentionally edit a shell script later, the next check may report a baseline change.
 demo line
 ppppppppp
+from demo branch
+demo
