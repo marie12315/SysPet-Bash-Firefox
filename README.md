@@ -91,3 +91,5 @@ Run `./gpu-diagnose.sh` and inspect `data/current.env` to see the detected adapt
 - Some process/port/auth-log checks require permissions and may be limited when not run as root. Do not run the whole project with `sudo` unless you understand the implications.
 - The mood thresholds are starter values for a course project. Validate them using your own stress diary and hardware.
 - Guard Dog creates a baseline for project shell scripts on its first run. If you intentionally edit a shell script later, the next check may report a baseline change.
+demo line
+ppppppppp
